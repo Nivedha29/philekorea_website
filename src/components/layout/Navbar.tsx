@@ -4,7 +4,7 @@ import logo from '../../assets/logo.png'
 import { navLinks } from '../../data/navigation'
 
 export default function Navbar() {
-  // Controls the mobile menu. Below the lg breakpoint the links collapse behind a button.
+  // Controls the mobile menu. Below 900px wide the links collapse behind a button.
   const [open, setOpen] = useState(false)
   const closeMenu = () => setOpen(false)
 
@@ -19,7 +19,7 @@ export default function Navbar() {
         </NavLink>
 
         {/* Desktop links. A parent with children becomes a dropdown. */}
-        <ul className="hidden items-center gap-5 lg:flex">
+        <ul className="hidden items-center gap-3 whitespace-nowrap min-[900px]:flex xl:gap-5">
           {navLinks.map((item) => (
             <li key={item.to} className="relative">
               {item.children ? (
@@ -75,7 +75,7 @@ export default function Navbar() {
           onClick={() => setOpen((o) => !o)}
           aria-expanded={open}
           aria-controls="mobile-menu"
-          className="inline-flex items-center justify-center rounded-md p-2 text-navy hover:bg-sky-light lg:hidden"
+          className="inline-flex items-center justify-center rounded-md p-2 text-navy hover:bg-sky-light min-[900px]:hidden"
         >
           <span className="sr-only">{open ? 'Close menu' : 'Open menu'}</span>
           <svg
@@ -98,7 +98,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <ul id="mobile-menu" className="border-t border-sky/40 bg-white lg:hidden">
+        <ul id="mobile-menu" className="border-t border-sky/40 bg-white min-[900px]:hidden">
           {navLinks.map((item) => (
             <li key={item.to} className="border-b border-sky/20 last:border-b-0">
               <NavLink
