@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/*
+  Phile Korea theme. These tokens create utility classes such as
+  bg-navy, text-navy, bg-sky-light and font-heading.
+  Change a colour here and every page follows.
+*/
+@theme {
+  --color-navy: #0b2545;
+  --color-navy-soft: #13315c;
+  --color-sky: #8da9c4;
+  --color-sky-light: #eef4fa;
+  --color-ink: #1f2937;
+
+  --font-sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+}
+
