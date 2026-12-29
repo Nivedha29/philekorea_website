@@ -15,7 +15,7 @@ export default function Navbar() {
         className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8"
       >
         <NavLink to="/" onClick={closeMenu} className="flex shrink-0 items-center">
-          <img src={logo} alt="Phile Korea" className="h-10 w-auto" />
+          <img src={logo} alt="Phile Korea" className="h-12 w-auto xl:h-16" />
         </NavLink>
 
         {/* Desktop links. A parent with children becomes a dropdown. */}

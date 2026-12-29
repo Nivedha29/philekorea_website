@@ -10,6 +10,7 @@ export type Highlight = {
 export type ServicePageContent = {
   eyebrow: string
   title: string
+  tagline?: { en: string; ko: string }
   intro: string
   sectionTitle: string
   highlights: Highlight[]
@@ -25,7 +26,11 @@ export const servicePages: Record<string, ServicePageContent> = {
   about: {
     eyebrow: 'About Phile Korea',
     title: 'About Us',
-    intro: 'Placeholder: who Phile Korea is, what it does and who it works with.',
+    tagline: {
+      en: 'From Research to Discovery — One Connected Platform.',
+      ko: '연구의 시작부터 발견까지, 하나의 플랫폼.',
+    },
+    intro: 'PhileKorea Technology is committed to advancing life science research through innovative technologies, high-quality research products, specialized laboratory services and scientific expertise. By integrating genomics, spatial biology, proteomics, molecular biology and bioinformatics, we empower researchers to accelerate discovery from experimental planning to data interpretation.',
     sectionTitle: 'Our approach',
     highlights: placeholderHighlights,
   },

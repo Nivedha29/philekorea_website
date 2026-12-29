@@ -15,6 +15,12 @@ export default function ServicePage({ content }: { content: ServicePageContent }
           <h1 className="mt-3 font-heading text-4xl font-semibold sm:text-5xl">
             {content.title}
           </h1>
+          {content.tagline && (
+            <div className="mt-4 text-xl font-medium">
+              <p>{content.tagline.en}</p>
+              <p lang="ko" className="mt-1 text-sky-light">{content.tagline.ko}</p>
+            </div>
+          )}
           <p className="mt-6 max-w-3xl text-lg text-sky-light">{content.intro}</p>
         </div>
       </section>
