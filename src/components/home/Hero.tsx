@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import nanopore from '../../assets/nanopore.png'
 
 // Placeholder headline and message. Replace with approved company copy.
 export default function Hero() {
@@ -32,10 +33,12 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Decorative panel. Swap in a lab photo when one is supplied. */}
+        {/* Nanopore image. bg-contain shows all of it without cropping. */}
         <div
-          aria-hidden="true"
-          className="hidden aspect-[4/3] rounded-2xl border border-sky/40 bg-navy-soft bg-cover bg-center bg-[url('/lab-hero.svg')] lg:block"
+          role="img"
+          aria-label="Nanopore"
+          style={{ backgroundImage: `url(${nanopore})` }}
+          className="aspect-[4/3] rounded-2xl border border-sky/40 bg-white bg-contain bg-center bg-no-repeat"
         />
       </div>
     </section>
