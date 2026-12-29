@@ -7,7 +7,14 @@ import SectionHeading from '../ui/SectionHeading'
 export default function ServicePage({ content }: { content: ServicePageContent }) {
   return (
     <>
-      <section className="bg-navy text-white">
+      <section className="relative isolate bg-navy text-white">
+        {content.backgroundImage && (
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 -z-10 bg-cover bg-center opacity-30"
+            style={{ backgroundImage: `url(${content.backgroundImage})` }}
+          />
+        )}
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-widest text-sky">
             {content.eyebrow}

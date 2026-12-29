@@ -1,3 +1,7 @@
+import geomxImage from '../assets/ncountergeomx.png'
+import ncounterImage from '../assets/nCounter.png'
+import singleronImage from '../assets/singleron.png'
+
 // Copy for the inner pages. Every line is a placeholder until Phile Korea
 // supplies approved wording. Nothing here is a claim about methods, results,
 // certification or turnaround times.
@@ -11,6 +15,7 @@ export type ServicePageContent = {
   eyebrow: string
   title: string
   tagline?: { en: string; ko: string }
+  backgroundImage?: string
   intro: string
   sectionTitle: string
   highlights: Highlight[]
@@ -45,6 +50,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     eyebrow: 'Laboratory services',
     title: 'nCounter Analysis',
     intro: 'Direct digital gene expression profiling with assay-specific sample QC and analysis.',
+    backgroundImage: ncounterImage,
     sectionTitle: 'Service highlights',
     highlights: [{ title: 'Multiplex profiling', description: 'Up to 800 targets depending on assay.' }],
   },
@@ -52,6 +58,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     eyebrow: 'Laboratory services',
     title: 'Singleron Analysis',
     intro: 'Placeholder: what Singleron analysis is and when it is used.',
+    backgroundImage: singleronImage,
     sectionTitle: 'Details',
     highlights: placeholderHighlights,
   },
@@ -59,6 +66,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     eyebrow: 'Laboratory services',
     title: 'GeoMx Analysis',
     intro: 'Placeholder: what GeoMx analysis is and when it is used.',
+    backgroundImage: geomxImage,
     sectionTitle: 'Details',
     highlights: placeholderHighlights,
   },

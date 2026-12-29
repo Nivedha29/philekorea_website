@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useState } from 'react'
 import SectionHeading from '../components/ui/SectionHeading'
+import ncounterImage from '../assets/nCounter.png'
 
 const panels = ['Immunology', 'Infectious Disease', 'Neuroscience', 'Oncology', 'miRNA Expression', 'Custom CodeSet', 'Not sure — consultation required']
 const steps = [
@@ -23,7 +24,12 @@ export default function NCounterPage() {
   const query = new URLSearchParams({ service: 'nCounter Analysis', sampleType: sample, sampleCount: count, notes: [panel && `Panel: ${panel}`, species && `Species: ${species}`, `Analysis: ${analysis}`].filter(Boolean).join('\n') })
   return (
     <>
-      <section className="bg-navy text-white">
+      <section className="relative isolate bg-navy text-white">
+  <div
+    aria-hidden="true"
+    className="absolute inset-0 -z-10 bg-cover bg-center opacity-30"
+    style={{ backgroundImage: `url(${ncounterImage})` }}
+  />
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-widest text-sky">Laboratory services / Bruker</p>
           <h1 className="mt-3 font-heading text-4xl font-semibold sm:text-5xl">nCounter® Analysis Service</h1>
